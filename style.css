@@ -10,14 +10,14 @@ body {
     background-color: #fffaf3;
 }
 
-/* Header */
+
 header {
     width: 100%;
     background-color: #ffffff;
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
 }
 
-/* Navigation Bar */
+
 .navbar {
     height: 90px;
     display: flex;
@@ -27,7 +27,7 @@ header {
     gap: 30px;
 }
 
-/* Logo */
+
 .logo {
     display: flex;
     flex-direction: column;
@@ -48,7 +48,6 @@ header {
     color: #777;
 }
 
-/* Navigation Links */
 .nav-links {
     display: flex;
     list-style: none;
@@ -67,7 +66,7 @@ header {
     color: #b44b2c;
 }
 
-/* Search Bar */
+
 .search-box {
     display: flex;
     align-items: center;
@@ -94,7 +93,7 @@ header {
     color: #8b3a24;
 }
 
-/* Shop and Profile */
+
 .nav-icons {
     display: flex;
     align-items: center;
@@ -116,7 +115,7 @@ header {
 
 
 
-/* Hero Section */
+
 .hero {
     min-height: 550px;
     width: 100%;
@@ -138,7 +137,7 @@ header {
     margin-top: 10px;
 }
 
-/* Transparent Text Overlay */
+
 .hero-overlay {
     background: rgba(56, 56, 56, 0.48);
     backdrop-filter: blur(3px);
