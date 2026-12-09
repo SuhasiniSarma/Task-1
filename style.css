@@ -1,0 +1,157 @@
+
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e0e1e2;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: #101820;
+    padding: 15px 35px;
+    margin-top: 5px;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+/* =========================
+   LOGO AND WEBSITE NAME
+========================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+#websitename {
+    color: white;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+.search-bar {
+    display: flex;
+    align-items: center;
+
+    background-color: white;
+    border: 2px solid #dce8df;
+    border-radius: 30px;
+
+    padding: 4px;
+    width: 300px;
+
+    transition: 0.3s ease;
+}
+
+.search-bar:focus-within {
+    border-color: #55b878;
+    box-shadow: 0 0 8px rgba(85, 184, 120, 0.35);
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 10px 14px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+    font-size: 14px;
+}
+
+.search-bar button {
+    width: 38px;
+    height: 38px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #27834b;
+    color: white;
+
+    font-size: 17px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: #174d2a;
+    transform: scale(1.06);
+}
+
+
+/* =========================
+   NAVIGATION LINKS
+========================= */
+
+.nav-links {
+    margin-left: auto;
+}
+
+.nav-links ul {
+    display: flex;
+    align-items: center;
+
+    gap: 24px;
+
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #69c98b;
+}
