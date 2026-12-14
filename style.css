@@ -535,3 +535,36 @@ header {
     line-height: 1.6;
 }
 
+
+.simple-footer {
+    background: #241b16;
+    color: white;
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+.simple-footer h2 {
+    font-size: 27px;
+    color: #f59e0b;
+    margin-bottom: 15px;
+}
+
+.footer-quote {
+    font-size: 16px;
+    color: #eee;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.footer-love {
+    color: #f5b7a5;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #51443b;
+    padding-top: 18px;
+    color: #aaa;
+    font-size: 12px;
+}
