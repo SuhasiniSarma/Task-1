@@ -47,7 +47,9 @@
 <!-- Hero Section -->
 
 <section class="hero" id="home">
-<img src="Images\Hero-image.jpg" alt="Hero image" class="hero-image">
+<video class="hero-video" autoplay loop muted playsinline>
+    <source src="videos\Hero-video.mp4" type="video/mp4">
+</video>
     <div class="hero-overlay">
 
         <h1>Suvasana Restaurant</h1>
@@ -217,6 +219,9 @@
     <div class="about-container">
         <div class="about-image">
             <img src="Images\About us.jpg" alt="Delicious food served at Suvasana Restaurant">
+            <button class="play-btn" onclick="openAboutVideo()">
+        ▶
+    </button>
         </div>
 
         <div class="about-content">
@@ -264,6 +269,21 @@
         </div>
     </div>
 </section>
+<div class="video-modal" id="aboutVideoModal">
+
+    <div class="video-container">
+
+        <button class="close-video" onclick="closeAboutVideo()">
+            &times;
+        </button>
+
+        <video id="aboutVideo" controls>
+            <source src="videos\about us.mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+</div>
 
 
 
