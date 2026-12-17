@@ -215,20 +215,29 @@
 </section>
 
 
+<!-- ABOUT US SECTION -->
+
 <section class="about-section" id="about">
+
     <div class="about-container">
+
+        <!-- About Image with Play Button -->
         <div class="about-image">
-            <img src="Images\About us.jpg" alt="Delicious food served at Suvasana Restaurant">
-            <button class="play-btn" onclick="openAboutVideo()">
-        ▶
-    </button>
+
+            <img src="Images/About us.jpg"
+                 alt="Suvasana Restaurant">
         </div>
 
+
+        <!-- About Content -->
         <div class="about-content">
 
             <span class="about-tag">ABOUT SUVASANA</span>
 
-            <h2>Good Food, Great Moments, <span>Beautiful Memories.</span></h2>
+            <h2>
+                Good Food, Great Moments,
+                <span>Beautiful Memories.</span>
+            </h2>
 
             <p class="about-intro">
                 Welcome to Suvasana Restaurant, where every meal is
@@ -249,6 +258,7 @@
 
                 <div class="highlight-box">
                     <h3>Our Mission</h3>
+
                     <p>
                         To serve fresh, delicious and quality food
                         while creating a welcoming experience for
@@ -256,35 +266,34 @@
                     </p>
                 </div>
 
+
                 <div class="highlight-box">
                     <h3>Our Vision</h3>
+
                     <p>
                         To become a trusted destination for food
                         lovers through authentic flavours and
                         exceptional hospitality.
                     </p>
                 </div>
+
             </div>
-            <a href="#menu" class="about-btn">Explore Our Menu</a>
+
+            <a href="#menu" class="about-btn">
+                Explore Our Menu
+            </a>
+
         </div>
+
     </div>
 </section>
-<div class="video-modal" id="aboutVideoModal">
-
-    <div class="video-container">
-
-        <button class="close-video" onclick="closeAboutVideo()">
-            &times;
-        </button>
-
-        <video id="aboutVideo" controls>
-            <source src="videos\about us.mp4" type="video/mp4">
-        </video>
-
-    </div>
-
+<div class="about-us-video">
+    <video controls width="1400">
+        <source src="videos\about us.mp4" type="video/mp4">
+    </video>
 </div>
 
+<!-- FULL-SCREEN VIDEO POPUP -->
 
 
 <section class="contact-section" id="contact">
@@ -361,6 +370,49 @@
         © 2026 Suvasana Restaurant. All Rights Reserved.
     </div>
 </footer>
+
+</body>
+<script>
+
+// OPEN ABOUT US VIDEO
+
+function openAboutVideo() {
+
+    const modal = document.getElementById("aboutVideoModal");
+
+    const video = document.getElementById("aboutVideo");
+
+    // Display video popup
+    modal.style.display = "flex";
+
+    // Start video
+    video.play().catch(error => {
+        console.error("Video playback error:", error);
+    });
+
+}
+
+
+// CLOSE ABOUT US VIDEO
+
+function closeAboutVideo() {
+
+    const modal = document.getElementById("aboutVideoModal");
+
+    const video = document.getElementById("aboutVideo");
+
+    // Stop video
+    video.pause();
+
+    // Reset video to beginning
+    video.currentTime = 0;
+
+    // Hide popup
+    modal.style.display = "none";
+
+}
+
+</script>
 
 </body>
 </html>
