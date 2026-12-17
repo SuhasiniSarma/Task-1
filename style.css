@@ -215,6 +215,7 @@ header {
     inset: 0;
     background: rgba(0, 0, 0, 0.30);
     z-index: 1;
+    pointer-events:none;
 }
 
 
@@ -225,6 +226,16 @@ header {
     padding: 50px;
 }
 
+#hero-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    background-color: #b95313;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+}
 .food-section{
     margin-top:30px;
     min-height: 700px;
