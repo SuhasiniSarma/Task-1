@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf3;
+}
+
+.login-container {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    min-height: 600px;
+    margin: 50px auto;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.login-image {
+    width: 50%;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.45)
+    ), url("../Images/restaurant-login.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.image-content {
+    padding: 30px;
+}
+
+.image-content h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.image-content p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.login-form-container {
+    width: 50%;
+    padding: 35px 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.back-home {
+    text-decoration: none;
+    color: #b95313;
+    font-size: 14px;
+    align-self: flex-end;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 380px;
+    margin: auto;
+}
+
+.login-form h2 {
+    font-size: 30px;
+    color: #422719;
+    margin-bottom: 10px;
+}
+
+.login-description {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #422719;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    border-color: #b95313;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #555;
+}
+
+.form-options a {
+    color: #b95313;
+    text-decoration: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #b95313;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #923f0e;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #555;
+}
+
+.signup-link a {
+    color: #b95313;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+
+    .login-container {
+        flex-direction: column;
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .login-image {
+        width: 100%;
+        min-height: 220px;
+    }
+
+    .login-form-container {
+        width: 100%;
+        padding: 30px 25px;
+    }
+
+    .login-form {
+        margin: 35px auto;
+    }
+
+    .image-content h1 {
+        font-size: 27px;
+    }
+}
